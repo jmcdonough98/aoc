@@ -11,7 +11,7 @@ def makeGraph(lines):
             e[vs[i]].add(v)
     return e
 
-def make_coords(e):
+def makeCoords(e):
     N = len(e)
     coords = {}
     corner = None
@@ -62,7 +62,7 @@ def check(coords):
 
 lines = open('input.txt').read().split('\n')
 e = makeGraph(lines) 
-coords = make_coords(e)
+coords = makeCoords(e)
 width = max(max(c) for c in coords.values())
 
 for v in coords:
